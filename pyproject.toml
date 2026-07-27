@@ -1,0 +1,15 @@
+[project]
+name = "lazy-fallback-switch"
+description = "Lazy indexed switches with a default route for ComfyUI."
+version = "0.1.0"
+requires-python = ">=3.10"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/SparknightLLC/ComfyUI-LazyFallbackSwitch"
+
+[tool.comfy]
+PublisherId = "sparknight"
+DisplayName = "Lazy Fallback Switch"
+requires-comfyui = ">=0.4.0"
